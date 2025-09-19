@@ -1,0 +1,58 @@
+{
+  "tool_map":{
+    ".txt": ["code-editor", "gui-editor", "cli-editor"],
+    ".md": ["code-editor", "gui-editor", "cli-editor"],
+    ".py": ["code-editor", "gui-editor", "cli-editor"],
+    ".c": ["code-editor", "gui-editor", "cli-editor"],
+    ".cpp": ["code-editor", "gui-editor", "cli-editor"],
+    ".sh": ["code-editor", "gui-editor", "cli-editor"],
+
+    ".jpg": ["eog", "gimp"],
+    ".jpeg": ["eog", "gimp"],
+    ".png": ["eog", "gimp"],
+    ".gif": ["eog"],
+
+    ".mp3": ["vlc"],
+    ".wav": ["vlc"],
+
+    ".mp4": ["vlc"],
+    ".mkv": ["vlc"],
+
+    "text/plain": ["code-editor", "gui-editor", "cli-editor"],
+    "image/jpeg": ["eog", "gimp"],
+    "image/png": ["eog", "gimp"],
+    "application/pdf": ["google-chrome"],
+
+    "directory": ["code-editor"]
+  },
+  "tools":{
+    "code-editor":{
+      "name":"VS Code",
+      "executable": "code"
+    },
+    "cli-editor":{
+      "name": "CLI Editor",
+      "executable":"$EDITOR"
+    },
+    "gui-editor":{
+      "name": "GUI Editor",
+      "executable":"gnome-text-editor"
+    },
+    "image-viewer":{
+      "name": "Image Viewer",
+      "executable": "eog"
+    },
+    "gimp":{
+      "name":"GIMP",
+      "executable": "gimp"
+    },
+    "vlc":{
+      "name": "VLC",
+      "executable": "vlc"
+    },
+    "google-chrome":{
+      "name":"Chrome",
+      "executable":"google-chrome"
+    }
+  }
+}
